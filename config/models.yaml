@@ -1,9 +1,9 @@
 fast:
-  provider: openai
-  model: gpt-6-luna
-  reasoning_effort: low
-  input_usd_million: 0.10
-  output_usd_million: 0.50
+  provider: openai # Empresa que fornece o modelo
+  model: gpt-6-luna # Modelo específico utilizado
+  reasoning_effort: low  # Nível de esforço de raciocínio necessário
+  input_usd_million: 0.10  # Custo por milhão de tokens de entrada (USD)
+  output_usd_million: 0.50  # Custo por milhão de tokens de saída (USD)
 balanced:
   provider: openai
   model: gpt-6.1-sol

@@ -33,6 +33,7 @@ def main():
         custo = (resposta.usage.input_tokens * perfil['input_usd_million']
                  + resposta.usage.output_tokens * perfil['output_usd_million']) / 1_000_000
         print('Custo estimado USD:', custo)
+        
 
 
 if __name__ == '__main__':
