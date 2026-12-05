@@ -26,7 +26,7 @@ def main():
         cliente, parametros = conectar(nome)
         inicio = time.perf_counter()
         resposta = cliente.responses.create(**parametros, input=pergunta,
-            instructions='Política fictícia: até 7 dias permite análise; aprovação humana é obrigatória.')
+            instructions='Política fictícia: até 7 dias permite análise; aprovação humana  é obrigatória.')
         print('Resposta:', resposta.output_text)
         print('Segundos:', round(time.perf_counter() - inicio, 3))
         print('Tokens entrada/saída:', resposta.usage.input_tokens, resposta.usage.output_tokens)
